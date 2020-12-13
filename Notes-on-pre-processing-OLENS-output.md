@@ -11,6 +11,11 @@ Fix:
 `ncatted -O -a axis,lat,a,c,Y tas_member${i}_192101-201412.nc`
 `done`
 
+Then 2D conservative remapping: 
+
+`for i in {0001..0050}; do`
+`cdo -O -b F64 -remapcon2,[target_grid].nc tas_member${i}_192101-201412.nc tas_member${i}_192101-201412_g025.nc`
+`done`
 
 
 
